@@ -2149,6 +2149,65 @@ body:has(.pl-hub,.wb-home,.karea,.v3-pair) .topbar .in,.wrap:has(>.pl-hub),.wrap
 @media(max-width:480px){.v3-meter{grid-template-columns:repeat(4,minmax(0,1fr))}.v3 .v3-group button:not(.btn){font-size:.92rem}.v3-homebar .cu-strip strong{display:none}.v3-homebar .cu-strip:after{display:block}}
 @media(prefers-reduced-motion:reduce){.v3 *,.v3-homebar *,.v3-entry{transition:none!important}}
 
+/* Evidence lab. Keep the current subject palette and user display settings. */
+.wrap.v31{max-width:1110px}
+.v31,.v31 *,.v31-entry,.v31-entry *{min-width:0;overflow-wrap:anywhere}
+.v31-hero,.v31-entry{display:flex;gap:16px;align-items:center;color:#f4fbff!important;background:radial-gradient(circle at 88% -40%,#156069,transparent 54%),#0e263e;border:1px solid #437187;border-radius:17px}
+.v31-hero{padding:clamp(18px,3vw,34px);justify-content:space-between}
+.v31-hero h1,.v31 h2,.v31 h3,.v31-entry b{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:750;line-height:1.18;letter-spacing:-.02em}
+.v31-hero h1{font-size:clamp(1.85rem,4vw,2.75rem);margin:.3em 0;color:#fff!important}
+.v31-hero p{color:#e2f4ff!important;margin:0;max-width:60ch}
+.v31-art{flex:0 0 24%;max-width:225px}
+.v31-hero span,.v31-eyebrow,.v31-call span,.v31-cards a>span{font-family:ui-monospace,monospace;font-size:.84rem;letter-spacing:.042em;font-weight:700;text-transform:uppercase}
+.v31-hero span,.v31-entry strong{color:#8debd8}
+.v31-entry{margin:18px 0;padding:14px 21px;text-decoration:none!important}
+.v31-entry .v31-art{flex:0 0 95px;max-width:95px}
+.v31-entry b{font-size:1.22rem;display:block;margin-bottom:4px;color:#fff}
+.v31-entry span{color:#e1f0fc;font-size:.96rem;line-height:1.45}
+.v31-entry strong{margin-left:auto;flex-shrink:0;font-size:.91rem}
+.v31-entry:hover,.v31-item:hover,.v31-cards a:hover{outline:2px solid var(--accent);outline-offset:2px}
+.v31 h2{font-size:1.48rem;margin:18px 0 9px}.v31 h3{font-size:1.2rem;margin:1em 0 .5em}
+.v31 p,.v31 li{line-height:1.55}.v31 p{margin:.66em 0}
+.v31-nav,.v31-call{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.v31-nav .btn,.v31-panel .btn,.v31-call .btn{min-height:44px;white-space:normal;max-width:100%;margin:0}
+.v31-call,.v31-panel,.v31-cards a,.v31-item{padding:clamp(15px,2vw,22px);border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink)!important;text-decoration:none!important}
+.v31-call{border-left:5px solid var(--accent);justify-content:space-between}
+.v31-call>div{flex:1 1 380px}
+.v31-call h2{margin:6px 0}
+.v31-cards,.v31-split,.v31-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.v31-cards a{display:flex;flex-direction:column}
+.v31-cards a b{margin-top:auto;color:var(--accent)}
+.v31-cards a h3{font-size:1.3rem}
+.v31-item{display:grid;grid-template-columns:1fr 2fr 1fr;gap:8px;align-items:center;padding:14px 18px;margin:9px 0}
+.v31-item span,.v31-write small,.v31-outcomes small{font-size:.94rem;line-height:1.45;color:var(--muted)}
+.v31-item strong{text-align:right;color:var(--accent)}
+.v31-split{grid-template-columns:minmax(0,1.36fr) minmax(0,1fr)}
+.v31-panel{margin:0 0 14px}
+.v31-panel h2:first-child{margin-top:0}
+.v31-panel summary{cursor:pointer;padding:9px 0;font-weight:700}
+.v31-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.96rem;line-height:1.6;color:var(--ink);background:var(--surface2);padding:12px;border-radius:10px}
+.v31-weak,.v31-log li,.v31-outcomes li{border-radius:10px;background:var(--surface2);padding:12px 14px}
+.v31-rule,.v31-log li{display:grid;gap:8px;align-items:end;grid-template-columns:repeat(3,minmax(0,1fr)) auto}
+.v31-rule{border:1px solid var(--line);border-radius:11px;padding:7px 11px 12px;margin:8px 0 13px}
+.v31-rule legend{padding:0 .5em;font-weight:700}
+.v31-rule label,.v31-fields label,.v31-write{display:grid;align-content:start;gap:5px}
+.v31-write{margin:14px 0}.v31 select,.v31 input,.v31 textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1px solid var(--muted);width:100%;border-radius:9px;min-height:44px;padding:8px;box-sizing:border-box}
+.v31 textarea{resize:vertical}.v31-rule>div{display:flex;gap:4px}
+.v31-rule div .btn{padding:7px;min-width:36px}
+.v31-fields{grid-template-columns:1fr 1fr;align-items:end}
+.v31-file{display:block;width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:var(--surface2);text-align:left;font:inherit;line-height:1.5;cursor:pointer;margin:8px 0}
+.v31-file[aria-pressed=true]{color:#fff;background:#0a5455;border:2px solid #7acabb}
+.v31-output{background:#0d293d;color:#d2fff0;padding:14px 18px;border-radius:10px;font:1rem/1.5 ui-monospace,monospace}
+.v31-log,.v31-outcomes{list-style:none;padding:0;margin:12px 0}
+.v31-log li{grid-template-columns:54px 1fr 1.2fr;font-size:.94rem;padding:8px 10px;align-items:start;border-radius:0}
+.v31-log li:nth-child(even){background:var(--surface)}
+.v31-outcomes li{margin:6px 0;display:grid;gap:4px;border-left:4px solid #218a78}
+.v31-outcomes .miss{border-left-color:#d5892d}
+.v31 :is(summary,button,select,input,textarea,[tabindex]){scroll-margin-top:89px}
+@media(max-width:930px){.v31-split{grid-template-columns:1fr}.v31-entry{flex-wrap:wrap}.v31-entry>div{flex:1 1 235px}.v31-entry strong{margin:0}}
+@media(max-width:700px){.v31-cards,.v31-item{grid-template-columns:1fr}.v31-item strong{text-align:left}.v31-hero .v31-art{display:none}.v31-entry .v31-art{display:none}.v31-entry{padding:16px}.v31-rule{grid-template-columns:1fr 1fr}.v31-rule div .btn{min-width:44px}}
+@media(max-width:485px){.v31-fields{grid-template-columns:1fr}.v31-log li{grid-template-columns:56px 1fr}.v31-log li span:last-child{grid-column:2}.v31-rule{grid-template-columns:1fr}.v31-nav .btn{flex:1 1 auto}}
+
 </style>
 </head>
 <body>
@@ -7184,7 +7243,7 @@ function normaliseStudy(p){
  }
 }
 const STUDY_TIMES={'1a':12,'1b':12,'1c':15,qoc:6,'2a':12,'2b':15,'3':18};
-function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shuffle,dayNum,fmtN,latest,cuDone,download,logAct}){
+function createStudy({app,ev31,getP,esc,save,setView,crumbs,refocus,storageNotice,shuffle,dayNum,fmtN,latest,cuDone,download,logAct}){
  const ids=ACT_ORDER,sets=SETS,pack=REHEARSALS;
  const tag=id=>id==='3'?'Task 3':ACTS[id].label;
  const title=id=>ACTS[id].name;
@@ -7214,7 +7273,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
      const m=a?.marks?.[k],row=FOCUS[k];
      if(Number.isInteger(m)&&m>=0&&m<=row.max){
        const ratio=m/row.max;
-       add(ratio<.75?80+Math.round(15*(1-ratio)):15,`${a.name} · ${row.name} · ${m}/${row.max}.`,'act/'+id,'Review the marking guide');
+       add(ratio<.75?80+Math.round(15*(1-ratio)):15,`${a.name} · ${row.name} · ${m}/${row.max}.`,ratio<.75&&!ev31.reviewed(k)?'verify/row/'+k:'act/'+id,ratio<.75&&!ev31.reviewed(k)?'Practise this marking row':'Review the marking guide');
      }
    }
    for(const s of sets.filter(x=>x.act===id&&!x.k)){
@@ -7244,6 +7303,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
        if(failed.length)add(87,`${STUDIO.cases[type][j][0]} · ${failed.length} practical checks need attention. Start with ${failed[0].label.toLowerCase()}.`,'studio/'+type+'/'+j,'Reopen the simulation');
      }
    }
+   const evidence=ev31.signal(id);if(evidence)add(99,evidence.why,evidence.route,'Retest this brief');
    const latestMiss=start()['v3-wrong-'+id];
    if(latestMiss)add(110,'The short check needs another attempt. Revisit the worked example first.','catchup/'+id+'/learn','Read the worked example');
    const top=signals.sort((x,y)=>y.score-x.score)[0]||{score:35,why:'No result recorded for this activity yet. Try a short check to set a starting point.'};
@@ -7509,6 +7569,395 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
  return {banner,plan,rank,programme,rehearse,reviewed,report,seconds,completed,stop};
 }
 
+/* Fictional records only. No connection to the computer, a server or a live network. */
+const VERIFY31=(()=>{
+ const groups=['Everyone','Visitor','Desk','Manager','Cover'];
+ const services=['Any service','Programme','Bookings','Refunds','Payroll'];
+ const jobs={
+  access:{title:'Who can do what?',task:'1c',row:'f7',topic:'netsec',tag:'01 · Access rules',aim:'Build a policy. Test both the services that must work and the ones that must stay private.',fields:[]},
+  restore:{title:'Can the desk reopen?',task:'2b',row:'f11',topic:'backup',tag:'02 · Data recovery',aim:'Inspect a recovered register, measure the interruption and decide which copy can be trusted.',fields:['Age of the copy in minutes','Minutes until reopening','Final receipt number']},
+  timeline:{title:'How far did it spread?',task:'2a',row:'f9',topic:'incident',tag:'03 · Incident records',aim:'Correct a clock difference and count affected devices without double-counting alarms.',fields:['First failed live check, HH:MM','Different affected desks','Minutes until all affected desks recover','Repeated failures beyond the first per desk']}
+ };
+ const pad=x=>String(x).padStart(2,'0'),clock=n=>pad(Math.floor(n/60))+':'+pad(n%60);
+ const ids=Object.keys(jobs);
+ function brief(seed){
+  const shift=seed%3,roles=[1,2,3,4],svcs=[1,2,3,4];
+  const loss=4+seed%7,limit=loss+3,start=565+(seed*7)%180,delay=3+seed%5,read=4+seed%4,copy=6+seed%6,deadline=delay+read+copy+2;
+  const name=['Bridge Hall','Glassworks Studio','Canal Theatre','Oakwell Rooms'][seed%4];
+  const make=(age,minutes,ok,i)=>{
+   const n=220+seed%56-age,first=n-3;
+   return {id:i,age,time:clock(start-age),duration:minutes,expected:n,lines:[first,first+1,first+2,...(ok?[n]:[])]}
+  };
+  // Sometimes the oldest or newest copy is the only acceptable one.
+  const damagedAge=[loss-2,loss+1,loss-1][shift],otherAge=[limit+5,limit+2,loss-2][shift];
+  const snapshots=[make(damagedAge,copy-1,false,'corrupt'),make(loss,copy,true,'ready'),make(otherAge,copy+(shift===2?4:2),true,'stale')];
+  const offset=2+seed%6,num=2+seed%3,extra=1+seed%4;
+  let log=[],finish=start+13+seed%9;
+  const add=(at,desk,event,source='Desk')=>log.push({time:clock(at+(source==='Desk'?offset:0)),desk,event,source});
+  add(start-5,'Training','Failed check','Test');add(start-2,'K7','Routine check passed','Monitor');
+  for(let i=0;i<num;i++){
+   add(start+i,'K'+(i+1),'Failed check');
+   add(finish-i,'K'+(i+1),'Service restored','Monitor');
+  }
+  for(let j=0;j<extra;j++)add(start+5+j,'K'+(j%num+1),'Failed check');
+  add(start+1,'K7','Low paper','Monitor');
+  add(finish+1,'Test rig','Failed check','Test');
+  const permission=(role,svc)=>svc===1||(svc===2&&(role===2||role===3||(role===4&&shift===1)))||(role===3&&svc===3&&shift!==2);
+  return {name,seed,shift,loss,limit,start,delay,read,copy,deadline,snapshots,offset,num,extra,finish,log,roles,svcs,permission};
+ }
+ const blank=id=>id==='access'?['1','0','1','1','2','2','1','3','0','0','4','2','0','3','3']:id==='restore'?['','','','']:['','','',''];
+ const check=(label,actual,want,why)=>({label,actual:String(actual),expected:String(want),pass:actual===want,why});
+ const integer=x=>/^\d{1,5}$/.test(x.trim())?Number(x.trim()):'Missing number';
+ function test(id,b,a){
+  if(id==='access'){
+   return b.roles.flatMap(g=>b.svcs.map(s=>{
+    let decision=false,how='No rule matched. The default block applied.';
+    for(let k=0;k<5;k++){
+     const [on,u,v]=a.slice(k*3,k*3+3).map(Number);
+     if(on&&(!u||u===g)&&(!v||v===s)){decision=on===1;how='Rule '+(k+1)+' matched first. Later rules did not run.';break}
+    }
+    return check(groups[g]+' → '+services[s],decision?'Allow':'Block',b.permission(g,s)?'Allow':'Block',how)
+   }))
+  }
+  if(id==='restore'){
+   const record=b.snapshots.find(s=>s.id===a[0]);
+   if(!record)return [];
+   const t=record.duration+b.delay+b.read,end=record.lines.at(-1);
+   return [check('Contents agree with the register',end,record.expected,'Compare the last receipt with the expected number. A readable copy may still be incomplete.'),
+    check('Data loss limit',record.age<=b.limit?'Within':'Outside','Within','The saved time is '+record.age+' minutes before the interruption. The limit is '+b.limit+'.'),
+    check('Reopening limit',t<=b.deadline?'Within':'Outside','Within','Include preparation, copying and checking. The limit is '+b.deadline+' minutes.'),
+    check('Age in minutes',integer(a[1]),record.age,'Compare the interruption with the time of this copy.'),
+    check('Recovery time in minutes',integer(a[2]),t,'Add '+b.delay+', '+record.duration+' and '+b.read+' minutes.'),
+    check('Last receipt read back',integer(a[3]),end,'Read the final line of the recovered file. Do not assume the expected entry exists.')];
+  }
+  const fail=b.log.filter(r=>r.source==='Desk'&&r.event==='Failed check'),desks=new Set(fail.map(r=>r.desk));
+  const time=r=>{const [h,m]=r.time.split(':').map(Number);return h*60+m-(r.source==='Desk'?b.offset:0)};
+  const first=Math.min(...fail.map(time)),last=Math.max(...b.log.filter(r=>desks.has(r.desk)&&r.event==='Service restored').map(time));
+  return [check('First failure on the monitor clock',a[0].trim().replace(/^(\d):/,'0$1'),clock(first),'The desk clock is ahead. Subtract '+b.offset+' minutes from desk entries only.'),
+   check('Distinct desks',integer(a[1]),desks.size,'Group the failed live checks by desk ID. Leave out the test rig and paper warning.'),
+   check('Full interruption in minutes',integer(a[2]),last-first,'Use the last confirmed recovery and the earliest corrected failure.'),
+   check('Extra failed checks',integer(a[3]),fail.length-desks.size,'Subtract the number of affected desks from the number of failed live checks.')];
+ }
+ function model(id,b){
+  if(id==='access')return ['1','0','1','1','2','2','1','3','2',b.shift===1?'1':'0','4','2',b.shift===2?'0':'1','3','3'];
+  if(id==='restore')return ['ready',String(b.loss),String(b.copy+b.delay+b.read),String(b.snapshots[1].expected)];
+  return [clock(b.start),String(b.num),String(b.finish-b.start),String(b.extra)];
+ }
+ function valid(id,a){
+  return Array.isArray(a)&&a.length===blank(id).length&&a.every((x,i)=>typeof x==='string'&&(id==='access'?(i%3===0?/^[0-2]$/:/^[0-4]$/).test(x):id==='restore'&&i===0?['','corrupt','ready','stale'].includes(x):x.length<=12));
+ }
+ function clean(id,s){
+  if(!s||!Number.isInteger(s.seed)||s.seed<1||s.seed>9999||!valid(id,s.input))return null;
+  const runs=Array.isArray(s.runs)?s.runs.filter(a=>valid(id,a)&&(id!=='restore'||a[0])).slice(0,6):[];
+  return {seed:s.seed,input:s.input,runs,hint:Number.isInteger(s.hint)&&s.hint>0?Math.min(s.hint,3):0,shown:s.shown===true&&!!runs.length};
+ }
+ function normalise(p){
+  for(const k in p.ans){
+   if(!k.startsWith('verify31-'))continue;
+   const id=k.slice(9);
+   if(ids.includes(id)){
+    let s=null;try{s=clean(id,JSON.parse(p.ans[k]))}catch{}
+    if(s)p.ans[k]=JSON.stringify(s);else delete p.ans[k];
+   }else if(/^(f([1-9]|1[0-5])-(draft|final|lock)|note-(access|restore|timeline)|archive-(access|restore|timeline))$/.test(id))p.ans[k]=p.ans[k].slice(0,id.startsWith('archive-')?18000:1600);
+   else delete p.ans[k];
+  }
+ }
+ return {jobs,ids,groups,services,brief,blank,test,model,clock,clean,normalise};
+})();
+
+/* Each mini-brief stands alone. The suggested answer is a comparison, never a mark. */
+const ROW31={
+f1:['access','The foyer opens for three evening performances each week. Two doors lead to the desk. One attendant checks tickets and hands out radios. Judge how likely it is that a visitor reaches a live terminal.','It could happen because there are visitors.','At changeover, one person must watch two doors while handing out radios. A visitor could reach the staffed side during that distraction. I would rate the opportunity as frequent at those times. A locked screen would reduce what someone could do after reaching it. I would check a changeover before rating the whole day.','Separate the chance of reaching the desk from the chance of seeing a live record. What would change your likelihood judgement?'],
+f2:['access','A relief worker can still open the bookings list a week after finishing. Identify the asset, the weakness and the route to harm.','The computer needs better security.','The valuable item is the list of customers and their visit times. Cover access has no end date, so a former worker can still view a future visit. The building lock cannot end an existing digital permission. Test with an expired practice role as well as a current one.','How would your explanation change if the list contained only seat totals?'],
+f3:['restore','Twelve groups arrive every ten minutes. Each needs its booking checked. The desk goes offline for 25 minutes. Estimate the immediate disruption, then explain a second consequence.','The venue loses money and its reputation suffers.','At a steady arrival rate about 30 groups reach the desk during the outage. Without a reliable list the queue continues after reopening. If staff instead admit people from an old list, they might allocate one seat twice. The queue estimate depends on arrivals being spread evenly.','Compare the consequence of a delay with the consequence of acting on a wrong record. Name one assumption.'],
+f4:['access','The bookings monitor faces a glass door in a busy corridor. Propose a physical change that still lets the attendant see the queue.','Install another camera.','Turn the screen across the line of sight from the door and fit a side filter. Keep the attendant facing the queue. Check a dummy record from the corridor and from the seated position in afternoon sunlight. A camera could show an incident afterwards but leaves the record visible.','Explain where the check takes place, the result you want and a possible drawback for staff.'],
+f5:['access','The desk must change bookings. Only a manager should approve refunds. Propose an enforceable control and a useful test.','Give each person their own login.','Map desk and manager accounts to separate permissions at the service. Hiding a refund button alone leaves the service decision untested. With dummy records, demonstrate one accepted booking change and one refused refund for the desk, then an accepted refund for the manager. Inspect the saved record after each.','Explain why testing only the refused action could disguise a wider outage.'],
+f6:['access','Agency cover varies daily. Yesterday’s role still works this morning. Assign responsibility for removing temporary access and keeping a useful record.','Staff must follow the access policy.','The shift lead records the cover worker, approved duties and finish time before access begins. A scheduled expiry removes those duties. At closing the lead compares the active list with the rota and records exceptions for the duty manager. A late extension needs a new end time and an approver.','What can the next shift inspect if the lead is absent? Include an escalation route.'],
+f7:['access','A visitor cannot reach bookings. Explain what else to capture before you accept the separation in your practice model.','The visitor was blocked so the network is safe.','I would show the same visitor opening the public programme, a desk user opening bookings and the visitor being refused bookings by the intended rule. A disconnected visitor could produce the same failed request. I would keep the policy revision and each labelled journey so a second run can be compared.','Add one test for an unexpected extra service. Distinguish the model result from any evidence you would collect in Packet Tracer.'],
+f8:['timeline','The duty manager and the technician will read the same handover. Rewrite “some machines went down, fixed now” so both can act on it. Assume desks K1 and K2 recovered at 10.14 and 10.17.','Issue resolved. Monitor later.','Bookings are available again at both desks. The service monitor recorded K1 at 10.14 and K2 at 10.17. These are monitor times. The next shift should place a dummy booking on each desk and record the reference. If either fails, use the paper list and notify the duty manager.','Put the operational consequence first. Make the clock, test and owner explicit.'],
+f9:['timeline','There are six failure lines for two live tills and one warning about low paper. Decide what belongs together and what to check first.','Seven separate incidents need attention.','Group failures by till and time before counting separate cases. The tills affect sales now, so confirm which can still take a booking. Keep the paper warning in the service queue unless the till can no longer produce a required receipt. Repeated alerts increase the evidence for persistence but do not add devices.','Which extra observation would raise the paper warning above the other work?'],
+f10:['timeline','Bookings become unavailable just after an approved change. A separate record shows an unexpected edit to a booking. Give two possible explanations and a safe next action.','A hacker definitely changed the booking.','A service interruption could follow the change. An unexpected booking edit also needs checking against authorised work. Neither timing nor an error message establishes a deliberate act. Preserve the two records, flag the disputed booking to the duty lead and compare the edit time and account with the change record before attributing a cause.','State what would weaken each explanation. Avoid identifying a person without evidence.'],
+f11:['restore','Log the recovery of a copy after a desk interruption at 11.20. The selected copy is from 11.14. Its final receipt should be 318. It opens at 11.32 with receipt 317.','Restored successfully. The file opens.','At 11.32 the test copy opened, twelve minutes after the stop. The six-minute-old snapshot should end at 318 but ends at 317. I recorded the wrong final entry as a failed contents check, left the original untouched and requested another intact copy. I would repeat the same comparison before release.','Specify which two pieces of evidence would let a reviewer reproduce the failure.'],
+f12:['restore','Explain why a separate recovery folder and a normal desk account are useful during verification. The technician can open the file but the desk cannot.','Run everything as administrator.','Restore into a separate test folder to keep the original available for comparison. A technician opening the copy proves readability under that account. It leaves everyday access unverified. Test with an authorised desk role, review its folder rights and confirm another role still cannot read customer entries.','Add a rollback point and a check for excessive access. Keep the account details fictional.'],
+f13:['restore','A copy opens inside the time allowance. Three receipts are missing. Decide what worked and where the evidence is weak.','The backup worked quickly.','The measured interruption supports the reopening time target for this test. Missing receipts leave a separate accuracy problem. A quick but incomplete register can lead to duplicated work. I would withhold the claim that normal service is restored until I can reconcile the three entries.','What would a second successful run demonstrate, and what would it still leave uncertain?'],
+f14:['timeline','During a 15-minute interruption a desk processed ten groups on paper. Two groups were then entered twice. Weigh the consequences of the workaround.','The paper list helped everyone.','Ten groups moved through the queue, but two duplicate records mean a fifth of the paper transactions need reconciliation. That creates extra closing work and may distort seat availability. A numbered paper slip would help match each group. I cannot generalise this rate beyond one short incident.','Compare one effect on visitors with one effect on the evening supervisor.'],
+f15:['restore','The venue can fund either more frequent copies or a rehearsal with the duty team this month. The newest two copies both contain a missing final line. Recommend the next step.','Buy faster equipment.','First investigate why the final line is absent and rehearse recovery against an independent receipt list. More frequent copies may reproduce the same defect. The duty lead should require two complete read-backs within the agreed time allowance before reopening. If complete copies are then consistently too old, increase their frequency.','Give your priority, an owner, a success measure and the finding that would reverse your decision.']
+};
+
+/* Individual practice. A practice pass is never promoted into the mark tracker. */
+function createEvidence31({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shuffle,rnd,download,latest}){
+ const V=VERIFY31,{ids,jobs,brief,test,clock}=V,rows=Object.keys(ROW31),prefix='verify31-';
+ const text=k=>getP().ans[prefix+k]||'',put=(k,v)=>{const a=getP().ans;if(v)a[prefix+k]=v;else delete a[prefix+k]};
+ const store=()=>{save();const a=app.querySelector('#v31-store');if(a)a.innerHTML=storageNotice()};
+ const read=id=>{try{return V.clean(id,JSON.parse(text(id)))}catch{return null}};
+ const write=(id,s)=>{put(id,JSON.stringify(s));store()};
+ const fits=(s,a)=>a&&s.input.every((v,i)=>v===a[i]);
+ const passed=(id,s)=>{if(!s||!fits(s,s.runs[0]))return false;const rs=test(id,brief(s.seed),s.input);return !!rs.length&&rs.every(r=>r.pass)};
+ const reviewed=k=>!!text(k+'-draft').trim()&&!!text(k+'-final').trim()&&text(k+'-draft').trim()!==text(k+'-final').trim()&&text(k+'-lock')==='yes';
+ const state=(id,s=read(id))=>!s?'Start':!s.runs.length?'In progress':!fits(s,s.runs[0])?'Retest':passed(id,s)?s.shown?'Passed with example':'Passed':'Repair';
+ const done=()=>ids.filter(i=>passed(i,read(i))).length,reviewCount=()=>rows.filter(reviewed).length;
+ const goal=id=>ids.includes(id)?'verify/'+id:'verify/row/'+id;
+ const link=(id,title,cls='')=>`<a class="btn ${cls}" href="#/${id}">${esc(title)}</a>`;
+ const button=(op,label,extra='',cls='')=>`<button type="button" class="btn ${cls}" data-verify="${op}" ${extra}>${esc(label)}</button>`;
+ const info=(k,label,help='')=>`<label class="v31-write"><b>${esc(label)}</b>${help?'<small>'+esc(help)+'</small>':''}<textarea rows="4" data-v31-note="${k}" maxlength="1600">${esc(text(k))}</textarea></label>`;
+ const fresh=(id,old=0)=>{let seed=1+rnd(9999);if(seed===old||id==='access'&&seed%3===old%3&&old)seed=seed%9999+1;return {seed,input:V.blank(id),runs:[],hint:0,shown:false}};
+ const signal=act=>{
+  const id=ids.find(i=>jobs[i].task===act),s=id&&read(id);
+  if(s?.runs?.length&&!passed(id,s))return {why:jobs[id].title+' · '+(fits(s,s.runs[0])?'Your last run left a failed check.':'Your edits need a new test.'),route:goal(id)};
+ };
+ function mark(k){
+  const f=FOCUS[k],n=ACTS[f.act].task,m=latest(n)?.[k];
+  return Number.isInteger(m)&&m<=f.max&&m>=0?m:null;
+ }
+ function next(){
+  const failed=ids.find(k=>signal(jobs[k].task));
+  if(failed)return [goal(failed),'Return to '+jobs[failed].title,'Check the first difference between the result and the target.'];
+  const weak=rows.filter(k=>!reviewed(k)&&mark(k)!==null&&mark(k)<.75*FOCUS[k].max).sort((a,b)=>mark(a)/FOCUS[a].max-mark(b)/FOCUS[b].max)[0];
+  if(weak)return [goal(weak),FOCUS[weak].name,'Latest marked attempt for this task · '+mark(weak)+' of '+FOCUS[weak].max+'. Try this evidence prompt.'];
+  const open=rows.find(k=>text(k+'-draft').trim()&&!reviewed(k));
+  if(open)return [goal(open),'Finish your revision','A first attempt is waiting for a comparison.'];
+  const lab=ids.find(i=>!passed(i,read(i)));
+  if(lab)return [goal(lab),jobs[lab].title,jobs[lab].aim];
+  const row=rows.find(k=>!reviewed(k));
+  return row?[goal(row),FOCUS[row].name,'Apply a practical result to a written decision.']:['verify/report','Review your evidence','Download your record and try a changed brief without looking at the example.'];
+ }
+ const graphic=()=>`<svg class="v31-art" viewBox="0 0 250 145" fill="none" aria-hidden="true" stroke-linecap="round" stroke-width="2.5"><path d="M4 84H236M113 4v127M19 45h189M19 121h189" stroke="#1a4d61" stroke-dasharray="3 8"/><path d="M10 73h25l13-41 20 84 15-53 11 10h40" stroke="#54e5c4" stroke-linejoin="round"/><circle cx="156" cy="64" r="48" fill="#102c45" stroke="#c0def5"/><circle cx="156" cy="64" r="38" stroke="#4c89ac"/><path d="m191 99 33 31" stroke="#ffbc61" stroke-width="13"/><path d="m137 66 13 13 26-32" stroke="#70eed2" stroke-width="7"/><path d="M220 27h16m-8-8v16M75 14h10m-5-5v10" stroke="#ffbc61"/></svg>`;
+ function entry(mode){
+  const count=mode==='row'?reviewCount()+' of 15 rows reviewed':done()+' of 3 briefs passing';
+  return `<a class="v31-entry" href="#/verify${mode==='row'?'/rows':''}">${graphic()}<div><b>${mode==='row'?'Practise the marking rows':'Evidence lab'}</b><span>${mode==='row'?'Write a decision, compare the reasoning and revise your evidence.':'Test access, check a restored file and reconstruct an interruption.'}</span></div><strong>${count} →</strong></a>`
+ }
+ function shell(title,content,small='Evidence lab'){
+  setView(`<div class="wrap v31">${crumbs([['Home','#/'],['Hands-on practice','#/practical'],...(title==='Evidence lab'?[['Evidence lab']]:[['Evidence lab','#/verify'],[small]])])}
+  <header class="v31-hero"><div><span>Barnsley College · Individual practice</span><h1>${esc(title)}</h1><p>${title==='Evidence lab'?'Run a check. Find the weak point. Show what changed.':'Offline simulation with fictional records. Practice results leave your assessment marks unchanged.'}</p></div>${graphic()}</header>
+  <nav class="v31-nav" aria-label="Evidence lab">${link('verify','Briefs')+link('verify/rows','Marking rows')+link('verify/report','My evidence')+link('programme','Study plan')}</nav>
+  <div id="v31-store">${storageNotice()}</div>${content}</div>`,title);refocus('.v31 h1')
+ }
+ function home(){
+  const [url,title,why]=next();
+  shell('Evidence lab',`<div class="v31-call"><div><span>Suggested next step</span><h2>${esc(title)}</h2><p>${esc(why)}</p></div>${link(url,'Continue','primary')}</div>
+  <h2>Three practical briefs</h2><p>These are offline simulations. Start with the worked technique or go straight to the records. Try a fresh version when you can explain your result.</p>
+  <div class="v31-cards">${ids.map(i=>`<a href="#/verify/${i}"><span>${jobs[i].tag}</span><h3>${jobs[i].title}</h3><p>${jobs[i].aim}</p><b>${state(i)} →</b></a>`).join('')}</div>
+  ${entry('row')}<p>Keep a backup <b>with answers</b> to move the practical records and drafts. The readable evidence download is for review. ${link('share','Back up work')}</p>`)
+ }
+ function list(){
+  shell('Practise the marking rows',`<p>Fifteen focused writing exercises cover 99 marks across the three tasks. These examples practise one part of each row. A full response needs evidence across the issued brief. Only your assessor can award marks.</p>
+   ${[1,2,3].map(n=>`<h2>Task ${n} · ${TASKS[n].marks} marks</h2>${rows.filter(k=>ACTS[FOCUS[k].act].task===n).map(k=>`<a class="v31-item" href="#/${goal(k)}"><span>${ACTS[FOCUS[k].act].label} · ${FOCUS[k].max} marks</span><b>${esc(FOCUS[k].name)}</b><strong>${reviewed(k)?'Reviewed':text(k+'-draft').trim()?'Draft':mark(k)!==null?'Latest '+mark(k)+'/'+FOCUS[k].max:'Start'} →</strong></a>`).join('')}`).join('')}`,'Marking rows')
+ }
+ function row(k){
+  if(!rows.includes(k))return list();
+  const [id,task,weak,strong,stretch]=ROW31[k],f=FOCUS[k],s=read(id);
+  const current=s&&fits(s,s.runs[0]);
+  shell(f.name,`<div class="v31-split"><div><section class="v31-panel"><span class="v31-eyebrow">${ACTS[f.act].label} · ${f.max} marks in the full row</span>
+   <h2>Make a decision</h2><p>${esc(task)}</p>
+   ${info(k+'-draft','My first response','Name the evidence and explain why it changes your judgement.')}
+   ${button('compare','Compare my response','','primary')}
+   <p id="v31-feedback" role="status"></p></section>
+   <section class="v31-panel" id="v31-comparison" ${text(k+'-draft').trim()&&text(k+'-final')?'':'hidden'}>
+    <h2 tabindex="-1">Compare the reasoning</h2><p class="v31-weak"><b>A thin answer</b><br>${esc(weak)}</p>
+    <h3>A stronger example</h3><p>${esc(strong)}</p><p><b>Now go further.</b> ${esc(stretch)}</p>
+    ${info(k+'-final','My revised response','Which conclusion is now better supported? Include the limit of the evidence.')}
+    ${button('review','Record my self-review','','primary')}<p role="status" id="v31-revised">${reviewed(k)?'Self-review recorded.':''}</p>
+    <div class="v31-nav">${link('verify/rows','All rows')+link('verify/report','Review my work')}</div>
+   </section></div>
+   <aside><section class="v31-panel"><h2>Review this row</h2><p>${esc(f.up)}</p>${link('act/'+f.act,'Open the full guide')}<p>Review the reasoning yourself. Saving different drafts records the work without grading it.</p></section>
+   <section class="v31-panel"><h2>Try a related case</h2>${current?'<p>'+esc(summary(id,s))+'</p>':'<p>Use a separate test to see whether the same reasoning holds.</p>'}${link(goal(id),jobs[id].title)}</section></aside></div>`,'Writing practice')
+ }
+
+ const advice={
+  access:['The first matching row decides. A broad rule can hide the row below it. Check the payroll results.','Replace the manager wildcard with a named destination. A row for everyone can meet the public requirement.','Give each additional permission its own line. Anything left over is blocked automatically.'],
+  restore:['Open a copy before accepting its timestamp. Is the expected last entry actually there?','Loss measures time before the stop. Reopening measures time afterwards. A good plan must meet both limits.','Discard incomplete copies. For each remaining option subtract the snapshot time from the stop. Then add the three recovery stages.'],
+  timeline:['Compare clocks before comparing events. Only desk entries need changing.','Filter to live failed checks. Group them by the K code and keep repeat lines separate.','Measure to the last relevant restoration. Subtract the number of distinct desks from the total failed live checks to find repeats.']
+ };
+ const sample={
+  access:'A café lets everyone see a menu. Only cashiers can record sales. Put “Everyone / Menu / Allow” and “Cashier / Sales / Allow” above a default block. A visitor should see the menu while a sale is refused. Both checks matter.',
+  restore:'An office stops at 10.02. The copy is from 09.54. The eight-minute gap is potential lost work. Three minutes of preparation, six to copy and two to validate give eleven minutes of interruption. The last order number still needs to match the register.',
+  timeline:'If a desk is three minutes fast, its 10.01 entry happened at 09.58 on the reference clock. Two alerts for that desk still describe one affected device. A restoration at 10.08 gives ten minutes of disruption.'
+ };
+ const policy=b=>'Read from the top. The first matching rule decides. Requests without a match are blocked. Everyone may read the programme. Desk staff and managers may use bookings. '+['Cover is off duty. Only managers may refund.','Cover may also use bookings today. Only managers may refund.','Cover is off duty. Refunds are suspended for everyone.'][b.shift]+' No one here may use payroll. Block everything else.';
+ const spec=(id,b)=>id==='access'?policy(b):id==='restore'?
+ 'The till stopped at '+clock(b.start)+'. The venue accepts at most '+b.limit+' minutes of potential data loss (recovery point objective, RPO) and '+b.deadline+' minutes to reopen (recovery time objective, RTO). Allow '+b.delay+' minutes to prepare, then the listed copy time, then '+b.read+' minutes to check. Use a complete file. Report its age, reopening time in minutes and the number you actually read back.':
+ 'Desk clocks run '+b.offset+' minutes ahead of the service monitor. Use monitor time. Count live failed checks once per desk, then count repeats separately. Ignore test records and paper warnings. Measure from the first live failure until the final affected desk recovers.';
+ const fileLabel=r=>'Copy at '+r.time+' · '+r.duration+' min to copy · expected final receipt '+r.expected;
+ const records=b=>b.log.slice().sort((x,y)=>x.time.localeCompare(y.time));
+ let order=new Map();
+ const sequence=(key,arr)=>{if(!order.has(key))order.set(key,shuffle(arr.map((_,i)=>i)));return order.get(key).map(n=>arr[n])};
+ function select(i,title,ordered,v){
+  return `<label><span>${title}</span><select data-v31-field="${i}">${sequence(i,ordered.map((n,j)=>[j,n])).map(([j,n])=>'<option value="'+j+'" '+(v===String(j)?'selected':'')+'>'+esc(n)+'</option>').join('')}</select></label>`
+ }
+ function controls(id,s,b){
+  const a=s.input;
+  if(id==='access')return `<h2>Policy editor</h2><p>Change a cell or move a rule. Disabled rows are ignored. Run the policy to see which rule handled each request.</p>
+  ${Array.from({length:5},(_,k)=>`<fieldset class="v31-rule"><legend>Rule ${k+1}</legend>
+  ${select(3*k,'Decision',['Off','Allow','Block'],a[3*k])+select(3*k+1,'Role',V.groups,a[3*k+1])+select(3*k+2,'Service',V.services,a[3*k+2])}
+  <div>${button('up','↑','aria-label="Move rule '+(k+1)+' up" data-pos="'+k+'" '+(k?'':'disabled'))+button('down','↓','aria-label="Move rule '+(k+1)+' down" data-pos="'+k+'" '+(k<4?'':'disabled'))}</div></fieldset>`).join('')}
+  <p class="v31-weak">If no rule matches, block the request.</p>`;
+  const pick=b.snapshots.find(r=>r.id===a[0]);
+  const source=id==='restore'?`<h2>Restore to a test folder</h2><p>The register lists three copies. Inspect each read-back, then leave your chosen copy open.</p>
+   ${sequence("copies",b.snapshots).map(r=>`<button type="button" data-verify="open" data-file="${r.id}" class="v31-file" aria-pressed="${r.id===a[0]}">${fileLabel(r)}</button>`).join('')}
+   <div id="v31-contents" tabindex="-1" class="v31-output">${pick?'Read-back at '+pick.time+'<br>'+pick.lines.map(n=>'R'+n+' · sale recorded').join('<br>'):'Select a copy to read its final lines.'}</div>`:
+   `<h2>Combined service log</h2><p>Recorded times are shown as received. A test message can appear among ordinary service records.</p>
+    <ol class="v31-log">${records(b).map(r=>`<li><b>${r.time}</b> <span>${r.source} · ${r.desk}</span><span>${r.event}</span></li>`).join('')}</ol>`;
+  return source+'<h3>Your findings</h3><div class="v31-fields">'+jobs[id].fields.map((f,k)=>{
+   const i=k+(id==='restore'?1:0);
+   return `<label>${f}<input type="text" data-v31-field="${i}" maxlength="12" ${id==='timeline'&&i===0?'placeholder="HH:MM"':'inputmode="numeric"'} value="${esc(a[i])}"></label>`;
+  }).join('')+'</div>';
+ }
+ function describe(id,b,a){
+  if(id==='access')return Array.from({length:5},(_,k)=>(k+1)+'. '+['Off','Allow','Block'][+a[3*k]]+' · '+V.groups[+a[3*k+1]]+' → '+V.services[+a[3*k+2]]).join('\n');
+  return (id==='restore'?fileLabel(b.snapshots.find(r=>r.id===a[0]))+'\n':'')+jobs[id].fields.map((f,k)=>f+' = '+(a[k+(id==='restore'?1:0)]||'blank')).join('\n');
+ }
+ const count=rs=>rs.filter(r=>r.pass).length+' of '+rs.length;
+ function summary(id,s){
+  const b=brief(s.seed),rs=test(id,b,s.runs[0]);
+  return b.name+' · '+s.seed+' · '+count(rs)+' checks passed.'+(s.shown?' Worked solution opened.':'')
+ }
+ function result(id,s,b){
+  const latestRun=s.runs[0];
+  if(!latestRun)return '<p>Run the check to reveal the observed outcomes.</p>';
+  const rs=test(id,b,latestRun),miss=rs.find(r=>!r.pass);
+  const earlier=s.runs[1]&&test(id,b,s.runs[1]);
+  return `<h3>${count(rs)} checks passed</h3>
+   <p>${miss?'Look at '+esc(miss.label)+'. '+esc(miss.why):'This version meets the brief in the simulation. What could still go wrong outside this model?'}</p>
+   ${earlier?`<p>Previous run · ${count(earlier)}. ${rs.filter((r,j)=>r.pass&&!earlier[j].pass).length} repaired. ${rs.filter((r,j)=>!r.pass&&earlier[j].pass).length} newly failing.</p>`:''}
+   <div class="v31-nav">${button('edit','Return to my inputs')}${button('note','Explain my result')}</div>
+   <ul class="v31-outcomes">${rs.map((r,i)=>`<li class="${r.pass?'met':'miss'}"><b>${r.pass?'Pass':'Review'} · ${esc(r.label)}</b>
+   <span>Expected ${esc(r.expected)} · observed ${esc(r.actual)}</span>${id==='access'||!r.pass?'<small>'+esc(r.why)+'</small>':''}</li>`).join('')}</ul>
+   <details><summary>Compare and restore attempts (${s.runs.length})</summary><p>Restoring puts an earlier answer back in the editor. Run it again to verify the change.</p>
+   ${s.runs.map((a,j)=>`<h4>${j===0?'Most recent':j+' run'+(j===1?'':'s')+' earlier'} · ${count(test(id,b,a))}</h4><pre>${esc(describe(id,b,a))}</pre>${button('take','Restore these inputs','data-i="'+j+'"')}`).join('')}</details>
+   ${s.shown?`<h3>One working solution</h3><pre>${esc(describe(id,b,V.model(id,b)))}</pre><p>${advice[id][2]}</p>`:button('model','Compare with a solution')}`;
+ }
+ let active='',selected='',current;
+ function lab(id,focus){
+  selected='';active=id;
+  const j=jobs[id],s=current=read(id)||fresh(id),b=brief(s.seed);
+  if(!read(id))write(id,s);
+  shell(j.title,`<div class="v31-split"><div><section class="v31-panel"><span class="v31-eyebrow">${j.tag} · Brief ${s.seed}</span>
+    <h2>${b.name}</h2><p>${spec(id,b)}</p>
+    <details><summary>Show the technique on another example</summary><p>${sample[id]}</p></details>
+    <div class="v31-nav">${link('topic/'+j.topic,'Revise this topic')+button('brief','Download brief')}</div></section>
+    <section class="v31-panel">${controls(id,s,b)}
+     <div class="v31-nav">${button('run','Run checks','','primary')+button('hint',s.hint===3?'All hints shown':'Hint '+(s.hint+1)+' of 3',s.hint===3?'disabled':'')}</div>
+     <div id="v31-hints" tabindex="-1">${advice[id].slice(0,s.hint).map(t=>'<p>'+esc(t)+'</p>').join('')}</div>
+    </section></div><aside><section class="v31-panel"><h2 id="v31-result" tabindex="-1">Test record</h2>
+     <p role="status" id="v31-status">${s.runs.length&&!fits(s,s.runs[0])?'Edited since the last check. Retest this version.':''}</p>
+     ${result(id,s,b)}</section>
+    <section class="v31-panel"><h2>Explain the result</h2>
+     ${info('note-'+id,'My evidence note','Identify a result, explain a change and give one limit of the test.')}
+     <div class="v31-nav">${link(goal(j.row),'Practise the related row')+link('verify/report','My evidence')}</div></section>
+    <details class="v31-panel"><summary>Try a fresh brief</summary><p>Keep a download first. Starting a new brief saves one previous report for this exercise and clears its editor and notes. Your other work stays in place.</p>${button('new','Start another brief')}</details></aside></div>`,j.tag);
+  if(focus){refocus(focus);$(focus)?.scrollIntoView({block:'center'})}
+ }
+
+ function record(id,s,briefOnly=false){
+  const b=brief(s.seed),data=id==='timeline'?records(b).map(r=>[r.time,r.source,r.desk,r.event].join(' | ')):id==='restore'?b.snapshots.map(r=>fileLabel(r)+' · read-back '+r.lines.join(', ')):['First matching row wins. Unmatched requests are blocked.'];
+  const lines=[jobs[id].title+' · '+b.name+' · '+s.seed,'Offline simulation',spec(id,b),...data];
+  if(briefOnly)return [...lines,'','What will you test?','What result would challenge your conclusion?','How would you repeat the check safely?'].join('\n');
+  lines.push('Current status · '+state(id,s)+(s.shown?' · Example opened':''),'Hints opened · '+s.hint);
+  if(!fits(s,s.runs[0]))lines.push('Untested inputs',id==='restore'&&!s.input[0]?'No copy open':describe(id,b,s.input));
+  s.runs.forEach((a,k)=>{
+   const r=test(id,b,a);lines.push('',(k?'Earlier run '+k:'Latest run')+' · '+count(r),describe(id,b,a),
+    ...r.map(z=>(z.pass?'Pass':'Review')+' · '+z.label+' · expected '+z.expected+' · observed '+z.actual));
+  });
+  lines.push('My explanation',text('note-'+id)||'No note yet.');return lines.join('\n');
+ }
+ const plain=v=>'<p style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(v)+'</p>';
+ function exportBody(){
+  const parts=[];
+  for(const id of ids){
+   const s=read(id);
+   if(s)parts.push('<article><h2>'+esc(jobs[id].tag)+'</h2>'+plain(record(id,s))+'</article>');
+   if(text('archive-'+id))parts.push('<article><h2>Previous brief</h2>'+plain(text('archive-'+id))+'</article>');
+  }
+  for(const k of rows)if(text(k+'-draft')||text(k+'-final')){
+   parts.push('<article><h2>'+esc(FOCUS[k].name)+'</h2>'+plain(ROW31[k][1])+plain('First response\n'+text(k+'-draft'))+plain('Revision\n'+text(k+'-final'))+plain(reviewed(k)?'Self-review recorded.':'Review pending.')+'</article>');
+  }
+  for(const type of STUDIO.types)STUDIO.cases[type].forEach((c,i)=>{
+   const k=STUDIO.key(type,i),a=getP().tick[k];
+   if(!a?.[13])return;
+   const add=(v,t)=>[t,...STUDIO.test(type,i,v).map(r=>(r.pass?'Passed':'Review')+' · '+r.label+' · '+r.detail)];
+   const prior=getP().tick['snap-'+k];
+   parts.push('<article><h2>'+esc(c[0])+' · '+(type==='network'?'Network':'Windows')+'</h2>'+plain([...(prior?.[13]?add(prior,'Saved snapshot'):[]),...add(a,'Latest tested simulation'),getP().ans[k]||''].join('\n'))+'</article>');
+  });
+  return '<p>Independent study only. All technical results here come from browser simulations. These are practice records. Review the evidence before drawing a conclusion.</p>'+parts.join('');
+ }
+ function report(){
+  shell('My evidence',`<section class="v31-call"><div><span>Work in this browser</span><h2>${done()} of 3 briefs passing · ${reviewCount()} of 15 rows reviewed</h2>
+   <p>Counts describe current practice. They cannot predict a grade. Opening an example is recorded separately.</p></div>${button('report','Download my record','','primary')}</section>
+   <p>The readable file includes up to six runs per brief, one earlier brief per lab, your evidence notes, row drafts and any currently tested network or Windows simulations. Check it for private information before sharing.</p>
+   <p>For an editable copy, use a backup with answers. ${link('share','Progress and backup')}</p>
+   ${ids.map(id=>{
+    const s=read(id);
+    return `<section class="v31-panel"><h2>${jobs[id].title}</h2><p>${state(id,s)} · ${s?.runs?.length||0} saved runs</p>
+     ${s?'<details><summary>Read this record</summary><pre>'+esc(record(id,s))+'</pre></details>':''}
+     ${text('archive-'+id)?'<details><summary>Previous brief</summary><pre>'+esc(text('archive-'+id))+'</pre></details>':''}${link(goal(id),'Return to brief')}</section>`
+   }).join('')}
+   <h2>Writing for the marking rows</h2>${rows.filter(k=>text(k+'-draft')||text(k+'-final')).map(k=>`<a class="v31-item" href="#/${goal(k)}"><b>${esc(FOCUS[k].name)}</b><strong>${reviewed(k)?'Reviewed':'Draft'} →</strong></a>`).join('')}${link('verify/rows','View all 15 rows')}`,'My evidence')
+ }
+ const $=s=>app.querySelector(s);
+ function view(id,k){
+  selected='';active='';current=null;order.clear();
+  if(id==='rows')return list();
+  if(id==='row'){selected=k;return row(k)}
+  if(id==='report')return report();
+  if(ids.includes(id))return lab(id);
+  return home();
+ }
+ function edit(e){
+  const el=e.target;if(!el.closest('.v31'))return;
+  if(el.hasAttribute('data-v31-note')){
+   const key=el.dataset.v31Note;put(key,el.value.slice(0,1600));
+   if(selected){put(selected+'-lock','');$('#v31-revised').textContent='';$('#v31-feedback').textContent='';if(!text(selected+'-draft').trim())$('#v31-comparison').hidden=true}
+   store();
+  }
+  if(el.hasAttribute('data-v31-field')&&current){
+   current.input[Number(el.dataset.v31Field)]=el.value;write(active,current);
+   if(current.runs.length)$('#v31-status').textContent=fits(current,current.runs[0])?'Inputs match the last check.':'Edited since the last check. Retest this version.';
+  }
+ }
+ app.addEventListener('input',edit);
+ app.addEventListener('change',e=>{if(e.target.matches('.v31 select'))edit(e)});
+ app.addEventListener('click',e=>{
+  const el=e.target.closest('[data-verify]');if(!el||!el.closest('.v31'))return;
+  const op=el.dataset.verify,s=current,id=active,k=selected;
+  if(op==='report')return download(exportBody(),'Cyber-practice-record','Cyber Security OSP | My evidence');
+  if(op==='compare'){
+   if(!text(k+'-draft').trim()){$('#v31-feedback').textContent='Write your first response before comparing.';refocus('[data-v31-note="'+k+'-draft"]');return}
+   $('#v31-comparison').hidden=false;refocus('#v31-comparison h2');$('#v31-comparison h2').scrollIntoView({block:'center'});return;
+  }
+  if(op==='review'){
+   const first=text(k+'-draft').trim(),last=text(k+'-final').trim();
+   if(!first||!last||first===last){$('#v31-revised').textContent='Keep a first response and make a change to your reasoning before recording your review.';return}
+   put(k+'-lock','yes');store();$('#v31-revised').textContent='Self-review recorded. You decide how well the evidence supports the answer.';return;
+  }
+  if(!s)return;
+  if(op==='edit'||op==='note'){
+   const where=op==='note'?'[data-v31-note]':id==='restore'?'[data-verify=open]':'[data-v31-field]';
+   refocus(where);$(where)?.scrollIntoView({block:'center'});return;
+  }
+  if(op==='brief')return download(plain(record(id,s,true)),'Cyber-brief-'+s.seed,jobs[id].title);
+  let focus='#v31-result';
+  if(op==='new'){
+   if(!el.dataset.sure){el.dataset.sure='1';el.textContent='Confirm new brief';return}
+   if(s.runs.length||text('note-'+id))put('archive-'+id,record(id,s).slice(0,18000));
+   order.clear();put('note-'+id,'');write(id,fresh(id,s.seed));lab(id);return;
+  }
+  if(op==='run'){
+   if(id==='restore'&&!s.input[0]){$('#v31-status').textContent='Open a copy first so you can inspect its contents.';refocus('#v31-status');return}
+   s.runs.unshift(s.input.slice());s.runs.length=Math.min(s.runs.length,6);
+  }else if(op==='open'){s.input[0]=el.dataset.file;focus='#v31-contents'}
+  else if(op==='take'){s.input=s.runs[Number(el.dataset.i)].slice();focus='[data-v31-field]'}
+  else if(op==='model'&&s.runs.length){s.shown=true;focus='.v31-outcomes ~ h3'}
+  else if(op==='hint'){s.hint=Math.min(3,s.hint+1);focus='#v31-hints'}
+  else if(op==='up'||op==='down'){
+   const old=Number(el.dataset.pos),to=old+(op==='up'?-1:1);
+   if(to<0||to>4)return;
+   const part=s.input.splice(3*old,3);s.input.splice(3*to,0,...part);focus='[data-v31-field="'+(3*to)+'"]';
+  }else return;
+  write(id,s);lab(id,focus);
+ });
+ return {entry,view,record,read,state,reviewed,passed,exportBody,signal,next,reviewCount,done};
+}
+
 /* ===== OSP PORTAL APPLICATION (engine carried over from the Core portal) ===== */
 (function () {
   'use strict';
@@ -7589,7 +8038,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
       else if(!(field==='requirement'&&/^T[1-6]$/.test(v))&&!(/^stamp[0-2]$/.test(field)&&/^\d{1,10}$/.test(v)))delete n.ans[k];
     }
     if(n.ans['pl-tested']!==(n.ans['pl-design']||JSON.stringify(PENNINE.inherited())))delete n.ans['pl-tested'];
-    normaliseStudy(n);
+    normaliseStudy(n);VERIFY31.normalise(n);
     n.ed = safeMap(o.ed, (v, k) => (['reg', 'sur', 'ini'].includes(k) && strOk(v, 60)) || (k === 'sess' && numOk(v) && v <= 600));
     n.a11y = safeMap(o.a11y, (v, k) => (A11Y_OK[k] || []).includes(v));
     return n;
@@ -7680,7 +8129,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     const f = FOCUS[fid], r = bandRange(f.max);
     return `<section class="ladder ${TASKS[ACTS[f.act].task].hue}" data-row="${fid}"><h3>${esc(f.name)} <span class="mkpill">${f.max} marks</span></h3>
       <ol class="bands3" reversed>${[2, 1, 0].map(k => `<li class="b${k + 1}"><span class="bn">Band ${k + 1}<small>${r[k][0]} to ${r[k][1]} marks</small></span><p>${esc(f.b[k])}</p></li>`).join('')}</ol>
-      <p class="up"><b>To move up:</b> ${esc(f.up)}</p></section>`;
+      <p class="up"><b>To move up:</b> ${esc(f.up)}</p><a class="btn" href="#/verify/row/${fid}">Practise this row →</a></section>`;
   }
   const actChip = id => `<a class="uchip ${TASKS[ACTS[id].task].hue}" href="${actHref(id)}">${ACTS[id].label}</a>`;
 
@@ -7709,7 +8158,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     const byTask = t => t === 1 ? 'blue' : t === 2 ? 'case' : 'edit';
     if (a === 'act') { const ac = ACTS[b]; if (!ac) return 'soc'; if (b === '2a' && c === 'example') return 'comic'; return byTask(ac.task); }
     if (a === 'task') return byTask(+b || 3);
-    if(a==='rehearse'||a==='programme')return 'soc';
+    if(a==='verify'||a==='rehearse'||a==='programme')return 'soc';
     if(a==='pennine')return b==='evaluate'?'edit':b==='evidence'?'case':'blue';
     if(a==='desk')return 'case';
     if(a==='workshop')return 'edit';
@@ -7749,7 +8198,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     const cell=(label,copy,href,action)=>`<div class="pg-cell"><b>${label}</b><p>${copy}</p><a href="#/${href}">${action} →</a></div>`;
     setView(`<div class="wrap pg">${crumbs([['Home','#/'],['My progress']])}<div class="pg-tag">Barnsley College · Independent study</div><h1>My progress</h1>
       <p>The home circles show how many practice sets you have tried. A perfect result in one set tells you about that set alone. Use these five checks to decide where to spend your next session.</p>${storageNotice()}
-      <div class="v3-pair">${STUDY.banner()}${STUDY.banner("cases")}</div><div class="pg-metrics">${[1,2,3].map(n=>{
+      <div class="v3-pair">${STUDY.banner()}${STUDY.banner("cases")}</div>${E31.entry()}<div class="pg-metrics">${[1,2,3].map(n=>{
         const {all,taken,secure,topics,missing,labs,tried,drafts,ip,work,entered,rows,mark,label}=progress24(n);
         const gaps=TASKS[n].acts.filter(a=>!setsFor(a).some(x=>setScore(x.id)!==null)).map(a=>ACTS[a].label);
         const incomplete=entered.length!==rows.length;
@@ -7797,6 +8246,14 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     add('Practice','Pennine Leisure Centre','#/projectlab/site','Floor plan risk assessment builder 1A security requirements designer 1B linked risks '+VENUE.map(x=>x[0]).join(' '));
     add('Page','My progress','#/progress','Check coverage writing knowledge practical work and mock marks');
     STUDIO.types.forEach(t=>STUDIO.cases[t].forEach((c,n)=>add('Simulation',(t==='network'?'Network lab':'Windows desktop')+' · '+c[0],'#/studio/'+t+'/'+n,STUDIO.modes[n]+' '+c[1]+(t==='network'?' Packet Tracer VLAN gateway switch router trunk':' backup restore accounts firewall updates'))));
+    add('Practice','Evidence lab','#/verify','Access rules, recovery and incidents. Test a change and review the evidence.');
+    add('Practice','Practise the marking rows','#/verify/rows','Write a response and compare the reasoning for all 15 marking rows.');
+    add('Practice','My evidence','#/verify/report','Download my practice record, notes, previous attempts and revised answers.');
+    VERIFY31.ids.forEach(id=>{
+      const j=VERIFY31.jobs[id],terms={access:'permissions policy payroll first match',restore:'backup receipt RPO RTO',timeline:'incident timeline drift repeated alerts'};
+      add('Evidence lab',j.title,'#/verify/'+id,j.tag+' · '+j.aim+' '+terms[id]);
+    });
+    Object.entries(ROW31).forEach(([k,row])=>add('Marking row',ACTS[FOCUS[k].act].label+' · '+FOCUS[k].name,'#/verify/row/'+k,'Writing practice '+row[1]));
     add('Practice','PC evidence lab', '#/catchup/lab', 'Task 2B Windows security hardening '+PROOF_LAB.map(r=>r.name).join(' '));
     add('Page','Catch-up course', '#/catchup', 'Missed a lesson? Learn the basics. Guided practice, starting point check and independent writing.');
     CATCHUP.forEach(l=>add('Catch-up lesson',cuName(l)+' '+l.title,cuPath(l,'learn'),[l.aim,l.clue,l.job,...l.worked.flat()].join(' ')));
@@ -7842,7 +8299,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
   }
 
   /* ---------- v2: calm home, routes, hubs and the learning pathway ---------- */
-  const VERSION = 'Version 3.0, December 2026';
+  const VERSION = 'Version 3.1, December 2026';
   const routeCard = (href, art, title, desc, hue) => `<a class="study-card ${hue || 'a1'}" href="${href}">${ROUTE_ART[art] ? `<span class="study-art">${CYBER_ART[art] || ROUTE_ART[art]}</span>` : `<span class="study-icon">${iconSvg(art, 28)}</span>`}<span class="study-copy"><b>${esc(title)}</b><small>${esc(desc)}</small></span><span class="study-arrow" aria-hidden="true">›</span></a>`;
   const studyCards = items => `<div class="study-cards">${items.map(x => routeCard(...x)).join('')}</div>`;
   const KIND = { hub: 'Task guide', method: 'Method', set: 'Practice', pt: 'Packet Tracer', know: 'Knowledge', class: 'Class topics', weak: 'Weakest row', hunt: 'Scenario', mis: 'Practical' };
@@ -8092,7 +8549,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     return `<span class="cu-tag">${n} of 5 areas checked</span><div class="bar"><i style="width:${n*20}%"></i></div>${n===5?'<p>You have checked all five examples. Recreate them on a practice machine using the details in your own brief. Record what actually happens.</p>':''}`;
   }
   function viewLab(){
-    setView(`<div class="wrap cu">${crumbs([['Home','#/'],['Hands-on practice','#/practical'],['Evidence lab']])}
+    setView(`<div class="wrap cu">${crumbs([['Home','#/'],['Hands-on practice','#/practical'],['PC evidence lab']])}
       <span class="cu-tag">Task 2B · Lantern Theatre</span><h1>PC evidence lab</h1>
       <p>What would convince you that BOX-01 is set up correctly? Choose two settings or checks in each section. Try the wrong choices too and see what would go wrong.</p>
       <p class="small muted">This is a browser exercise. It cannot inspect your PC or change Windows. A tick records a successful practice attempt. Collect real evidence in an authorised practice environment.</p>
@@ -8194,7 +8651,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     setView(`<div class="wrap">${crumbs([['Home', '#/'], ['Prepare for the tasks']])}
       ${banner('a1', 'target', 'Assessment preparation', 'Prepare for the tasks')}
       <p class="lede">Choose a task. Each activity takes you through how it is marked, the method, a worked example and practice, then a checklist for your evidence.</p>
-      ${PL.hub()}
+      ${E31.entry("row")}${PL.hub()}
       <div class="v3-pair">${STUDY.banner("cases")}${STUDY.banner()}</div>
       ${studyCards([1, 2, 3].map(n => ['#/task/' + n, TASKS[n].icon, 'Task ' + n + ': ' + TASKS[n].title, `${TASKS[n].marks} marks, ${hoursText(TASKS[n].hours)}. Activities ${TASKS[n].acts.map(a => ACTS[a].label).join(', ')}.`, TASKS[n].hue]))}
       ${cuStrip()}
@@ -8206,7 +8663,8 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
   const PG=createProject({app,getP:()=>P,esc,save,setView,crumbs,refocus,shuffle,storageNotice});
   const CW=createCasework({getP:()=>P,app,esc,save,shuffle,crumbs,setView,refocus,storageNotice,download:PG.download});
   const PL=createCampus({app,getP:()=>P,esc,save,setView,crumbs,refocus,storageNotice,PG,CW,shuffle});
-  const STUDY=createStudy({app,getP:()=>P,esc,save,setView,crumbs,refocus,storageNotice,shuffle,dayNum,fmtN,cuDone,logAct,download:PG.download,
+  const E31=createEvidence31({app,getP:()=>P,esc,save,setView,crumbs,refocus,storageNotice,shuffle,rnd,download:PG.download,latest:n=>{const a=latestAtt(n);return a?attData(a)[n]:null}});
+  const STUDY=createStudy({app,ev31:E31,getP:()=>P,esc,save,setView,crumbs,refocus,storageNotice,shuffle,dayNum,fmtN,cuDone,logAct,download:PG.download,
    latest:n=>{const k=latestAtt(n);return k?{name:ATT.find(x=>x[0]===k)[1],marks:attData(k)[n]}:null}});
   const WB=makeWorkbench({app,getP:()=>P,esc,shuffle,save,logAct,crumbs,refocus,storageNotice,setView});
   function viewPractical() {
@@ -8214,7 +8672,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     setView(`<div class="wrap wb-home">${crumbs([['Home', '#/'], ['Hands-on practice']])}
       ${banner('a2', 'monitor', 'Practise independently', 'Hands-on practice')}
       <p class="lede">Try a guided build, repair a fault, then work independently. Both labs run offline. Take what you learn into Packet Tracer and VirtualBox at Barnsley College.</p>
-      ${WB.hub()}${PL.hub()}<h2>Drills, missions and guides</h2>
+      ${E31.entry()}${WB.hub()}${PL.hub()}<h2>Drills, missions and guides</h2>
       ${studyCards([['#/missions', 'practical', 'Packet Tracer missions', `${misCount()} of ${MISSIONS.length} complete. Next: ${next.title}.`, 'a2'], ['#/drills', 'terminal', 'Packet Tracer drills', 'Short command drills with show commands that prove your work.', 'a1'], ['#/act/1c/plan', 'switch', '1C plan and lab cards', 'The addressing plan and five lab cards to build in Packet Tracer.', 'a1'], ['#/catchup/lab', 'shield', 'PC evidence lab', 'Practise all five 2B requirements in your browser.', 'a5'], ['#/act/2b/setup', 'monitor', 'Set up a Windows 11 virtual machine', 'VirtualBox step by step, with a snapshot to fall back on.', 'a6'], ['#/act/2b/walkthrough', 'shield', 'Harden Windows 11', 'All five 2B requirements with the screenshots that prove them.', 'a6'], ['#/scenario/physio', 'eye', 'Risk hunts', 'Spot the risks on three practice floor plans.', 'a4']])}
       ${cuStrip(CATCHUP.find(l=>l.id==="2b"))}
       <h2>From the browser to a Barnsley College PC</h2>
@@ -8687,9 +9145,9 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
 
   /* ---------- links to the Year 1 Core revision portal ---------- */
   const CORE_URL = 'https://davidhes1.github.io/dss-core-rev/';
-  const CORE_T = { '2.4': 'Support', '2.8': 'Risk and risk assessment', '2.10': 'Responding to support issues', '2.11': 'Sources of knowledge', '4.1': 'Legislation', '4.2': 'Guidelines', '5.3': 'Risks of using digital systems', '5.4': 'Technical change management', '6.2': 'Emerging technologies', '7.1': 'Hardware', '7.3a': 'Networks part 1: types, topologies and models', '7.4': 'Virtual environments', '7.6': 'Resilient digital environments', '8.2a': 'Technical threats', '8.2b': 'Vulnerabilities, human threats and physical security', '8.3': 'Threat mitigation', '8.4': 'How security components work together' };
-  const CORE_MAP = { threats: ['8.2a', '8.2b'], raproc: ['2.8'], measure: ['2.8', '5.3'], vulns: ['8.2b'], controls: ['8.3'], netsec: ['7.3a', '8.3'], crypto: ['8.3'], gov: ['4.2'], policy: ['4.2'], law: ['4.1'], cni: ['6.2'], terms: ['8.4'], incident: ['2.10'], itsm: ['2.4', '5.4'], systems: ['7.1', '7.4'], vtools: ['2.11'], ce: ['8.3'], backup: ['7.6'], sources: ['2.11'], evaluate: ['2.10','2.11'], ethics: ['4.2'] };
-  const coreBox = id => { const l = CORE_MAP[id]; if (!l || !CORE_URL) return ''; return `<aside class="corebox"><span class="cb-ic">${iconSvg('links', 24)}</span><div><b>Year 1 Core refresher</b><span>${id==='evaluate'?'Use 2.10 to reflect on what worked and what to change. Use 2.11 to check whether your evidence supports your judgement.':'Open the related Core material in a new tab.'}</span><ul>${l.map(c => `<li><a href="${CORE_URL}#/topic/${c}" target="_blank" rel="noopener">${c} ${esc(CORE_T[c])}</a></li>`).join('')}</ul></div></aside>`; };
+  const CORE_T = { '2.4': 'Support', '2.8': 'Risk and risk assessment', '2.10': 'Choosing how to handle a support issue', '2.11': 'Sources of knowledge', '4.1': 'Legislation', '4.2': 'Guidelines', '5.3': 'Risks of relying on digital systems', '5.4': 'Technical change management', '6.2': 'Emerging technologies', '7.1': 'Hardware', '7.3a': 'Networks part 1: types, topologies and models', '7.4': 'Virtual environments', '7.6': 'Resilient digital environments', '8.2a': 'Technical threats', '8.2b': 'Vulnerabilities, human threats and physical security', '8.3': 'Threat mitigation', '8.4': 'How the parts of effective security work together' };
+  const CORE_MAP = { threats: ['8.2a', '8.2b'], raproc: ['2.8'], measure: ['2.8', '5.3'], vulns: ['8.2b'], controls: ['8.3'], netsec: ['7.3a', '8.3'], crypto: ['8.3'], gov: ['4.2'], policy: ['4.2'], law: ['4.1'], cni: ['7.6', '5.3', '6.2'], terms: ['8.4'], incident: ['2.10'], itsm: ['2.4', '5.4'], systems: ['7.1', '7.4'], vtools: ['2.11'], ce: ['8.3'], backup: ['7.6'], sources: ['2.11'], evaluate: ['2.10','2.11'], ethics: ['4.2'] };
+  const coreBox = id => { const l = CORE_MAP[id]; if (!l || !CORE_URL) return ''; return `<aside class="corebox"><span class="cb-ic">${iconSvg('links', 24)}</span><div><b>Year 1 Core refresher</b><span>${id==='cni'?'Think about an essential service. Use 7.6 to plan for failure, 5.3 to trace the consequences and 6.2 to consider connected devices.':id==='evaluate'?'Use 2.10 to reflect on what worked and what to change. Use 2.11 to check whether your evidence supports your judgement.':'Open the related Core material in a new tab.'}</span><ul>${l.map(c => `<li><a href="${CORE_URL}#/topic/${c}" target="_blank" rel="noopener">${c} ${esc(CORE_T[c])}</a></li>`).join('')}</ul></div></aside>`; };
   const CAN_SAVE = (() => { try { const k = '__osp_check'; localStorage.setItem(k, '1'); localStorage.removeItem(k); return true; } catch (e) { return false; } })();
   /* ---------- knowledge topics ---------- */
   const K_BY = {}; KNOW.forEach(t => { K_BY[t.id] = t; });
@@ -9749,6 +10207,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
     const [a, b] = parts;
     setNav(a === 'planner' ? 'planner' : a === 'settings' ? 'settings' : ['knowledge', 'topic', 'checklist'].includes(a) ? 'knowledge' : !a ? 'home' : '');
     if (a === 'catchup') {cuRoute(b,parts[2]); refocus('.cu h1'); return;}
+    if(a==='verify')return E31.view(b,parts[2]);
     if(a==='programme')return STUDY.plan(b);
     if(a==='rehearse')return STUDY.rehearse(b,parts[2]);
     if (a === 'tasks') return viewTasksHub();
@@ -9845,7 +10304,7 @@ function createStudy({app,getP,esc,save,setView,crumbs,refocus,storageNotice,shu
   window.addEventListener('hashchange', route);
   route();
 
-  window.OSP = { STUDY,STUDY_TIMES,RETRIEVAL,REHEARSALS,PL,PENNINE,INCIDENTS,WRITING,CW, PG,VENUE,BUILD_LESSONS,progress24, STUDIO, FIELD, PROOF_LAB, CATCHUP, CU: {cuCount,cuNext,cuQuestion,cuSimulation,cuStep,cuScreen}, CORE: CORE_MAP, SEARCH: q => searchRun(q).map(e => [e.type, e.title, e.url]), DIST: districtFor, READY: n => readiness(n), WIS: WISSUES, CATS, SAMP: SAMPLES, P: () => P, KEY, W: { level, cvssBand, caFlowMatrix }, TERMS: () => TERMS, Q: { prep, mark, cmdOk, normCmd, KW, correctText }, SETS, KNOW, topicState: id => topicState(K_BY[id]), stampHtml: (a, b, c) => stampHtml(a, b, c), shuffle, events, upcoming, phases, focusTask, planTasks, planFor, FL: { dayNum, weekStart }, SH: { makeCode, readCode, makeBackup, readBackup, summary }, TASKS, ACTS, ACT_ORDER, FOCUS, SPEC, logAct, MIS: MISSIONS, FLAGS: () => [...misFlags()], NORM: o => normaliseProgress(o), isYmd, EVIDENCE, INDEP, GUIDED, TEMPLATES, HGAPS, MIS_SITE, LW: { subnetCalc, vpRoute, aleCalc }, LEARN, nextAction: () => nextAction(), pathStages: () => pathStages() };
+  window.OSP = { E31,VERIFY31,ROW31,STUDY,STUDY_TIMES,RETRIEVAL,REHEARSALS,PL,PENNINE,INCIDENTS,WRITING,CW, PG,VENUE,BUILD_LESSONS,progress24, STUDIO, FIELD, PROOF_LAB, CATCHUP, CU: {cuCount,cuNext,cuQuestion,cuSimulation,cuStep,cuScreen}, CORE: CORE_MAP, SEARCH: q => searchRun(q).map(e => [e.type, e.title, e.url]), DIST: districtFor, READY: n => readiness(n), WIS: WISSUES, CATS, SAMP: SAMPLES, P: () => P, KEY, W: { level, cvssBand, caFlowMatrix }, TERMS: () => TERMS, Q: { prep, mark, cmdOk, normCmd, KW, correctText }, SETS, KNOW, topicState: id => topicState(K_BY[id]), stampHtml: (a, b, c) => stampHtml(a, b, c), shuffle, events, upcoming, phases, focusTask, planTasks, planFor, FL: { dayNum, weekStart }, SH: { makeCode, readCode, makeBackup, readBackup, summary }, TASKS, ACTS, ACT_ORDER, FOCUS, SPEC, logAct, MIS: MISSIONS, FLAGS: () => [...misFlags()], NORM: o => normaliseProgress(o), isYmd, EVIDENCE, INDEP, GUIDED, TEMPLATES, HGAPS, MIS_SITE, LW: { subnetCalc, vpRoute, aleCalc }, LEARN, nextAction: () => nextAction(), pathStages: () => pathStages() };
 })();
 
 </script>
